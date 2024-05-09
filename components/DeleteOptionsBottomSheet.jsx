@@ -3,7 +3,7 @@ import BottomSheet from '@gorhom/bottom-sheet';
 import { Text, Pressable, View } from 'react-native';
 import { Feather } from '@expo/vector-icons';
 
-function DeleteOptionsBottomSheet({ children, bottomSheetRef, deleteMode, setDeleteMode, setPolygonCoordinates, previousCoordinates, setPreviousCoordinates, setMarkersToDelete }) {
+function DeleteOptionsBottomSheet({ children, deleteSheetRef, deleteMode, setDeleteMode, setPolygonCoordinates, previousCoordinates, setPreviousCoordinates, setMarkersToDelete }) {
 
   const snapPoints = useMemo(() => [200], []);
   const handleSheetChanges = useCallback((index) => {
@@ -17,10 +17,9 @@ function DeleteOptionsBottomSheet({ children, bottomSheetRef, deleteMode, setDel
   return (
     <BottomSheet
       style={{ flex: 1 }}
-      color={'#7f1d1d'}
       backgroundStyle={{ backgroundColor: '#7f1d1d' }}
       handleIndicatorStyle={{ backgroundColor: '#fee2e2' }}
-      ref={bottomSheetRef}
+      ref={deleteSheetRef}
       index={deleteMode ? 0 : -1}
       snapPoints={snapPoints}
       enablePanDownToClose={true}
