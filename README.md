@@ -86,8 +86,6 @@ Units of measurement available: `feet`, `yards`, `miles`, `acres`, `meters`, and
 
 ## Contact
 
-For issues, please create an issue on the [project repo](https://github.com/a-down/quick-measure-gps-app/issues).
+For issues, please create an issue on the [project repo](https://github.com/coolpenguin-dev/quick-measure-gps-app/issues).
 
-For requests, suggestions, and complaints reach out at [alec@alecdowning.com](mailto:alec@alecdowning.com).
-
-For conversations and connections, reach out on [LinkedIn](https://linkedin.com/in/alec-downing/).
+For requests, suggestions, and complaints reach out at [hellomiguelm041@gmail.com](mailto:hellomiguelm041@gmail.com).
